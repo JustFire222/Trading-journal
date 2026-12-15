@@ -167,6 +167,66 @@
   .toast-box { max-width:420px; padding:11px 16px; border-radius:10px; font-size:13.5px; font-weight:500; background:#18181B; color:var(--tx); border:1px solid var(--line2); box-shadow:0 8px 28px rgba(0,0,0,.6); border-left:3px solid var(--gain); }
   .toast-box.err { border-left-color:var(--loss); }
 
+  /* ============ CHALLENGE / JOURNEY ============ */
+  .grid-cols-3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .btn-light { background:#FAFAFA; color:#000; }
+  .pill.warn { background:rgba(212,167,44,.12); color:#D4A72C; }
+  .chk { color:var(--gain); font-weight:700; }
+
+  .seg2 { display:grid; grid-template-columns:1fr 1fr; gap:4px; padding:4px; background:#0B0B0D; border:1px solid var(--line); border-radius:12px; }
+  .seg2 button { min-height:40px; border-radius:9px; font-size:14px; font-weight:600; color:var(--tx3); }
+  .seg2 button.on { background:#1C1C1F; color:#fff; box-shadow:inset 0 0 0 1px var(--line2); }
+  .cnt { display:inline-block; min-width:18px; padding:0 5px; margin-left:4px; border-radius:9px; background:#26262A; color:var(--tx2); font-size:11px; line-height:18px; }
+  .back { display:flex; align-items:center; min-height:40px; margin-bottom:6px; font-size:14px; font-weight:600; color:var(--tx2); }
+
+  .sw-row { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:56px; padding:8px 14px; border:1px solid var(--line); border-radius:10px; background:var(--field); cursor:pointer; }
+  .sw { position:relative; width:44px; height:26px; flex:0 0 44px; }
+  .sw input { position:absolute; top:0; left:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
+  .sw i { position:absolute; top:0; left:0; right:0; bottom:0; border-radius:999px; background:#2A2A2E; transition:background .15s; pointer-events:none; }
+  .sw i::after { content:""; position:absolute; top:3px; left:3px; width:20px; height:20px; border-radius:50%; background:#fff; transition:transform .15s; }
+  .sw input:checked + i { background:var(--gain); }
+  .sw input:checked + i::after { transform:translateX(18px); }
+  .chbox { background:var(--field); border:1px solid var(--line); border-radius:12px; padding:14px; }
+
+  .bar { height:6px; border-radius:3px; background:#1C1C1F; overflow:hidden; margin-top:7px; }
+  .bar i { display:block; height:100%; border-radius:3px; }
+  .bar i.ok { background:var(--gain); } .bar i.mid { background:#D4A72C; } .bar i.hi { background:var(--loss); }
+  .mx-row + .mx-row { margin-top:14px; }
+  .mx-top { display:flex; align-items:baseline; justify-content:space-between; gap:8px; }
+  .mx-l { font-size:13px; font-weight:600; color:var(--tx); }
+  .mx-v { font-size:12.5px; color:var(--tx2); text-align:right; }
+  .mx-sub { font-size:11.5px; color:var(--tx3); margin-top:5px; }
+  .mini { background:var(--field); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  .mini-v { font-size:17px; font-weight:600; color:#fff; letter-spacing:-.01em; }
+  .mini-s { font-size:11.5px; color:var(--tx3); margin-top:2px; }
+  .goal { border-color:var(--gain-bd); background:rgba(16,185,129,.07); }
+  .goal-t { font-size:15px; font-weight:700; letter-spacing:.06em; color:var(--gain); }
+  .goal-s { font-size:13px; color:var(--tx2); margin-top:4px; line-height:1.45; }
+
+  .tl { position:relative; padding-left:24px; }
+  .tl::before { content:""; position:absolute; left:7px; top:8px; bottom:8px; width:1px; background:var(--line2); }
+  .tl-item { position:relative; margin-bottom:12px; }
+  .tl-dot { position:absolute; left:-22px; top:18px; width:11px; height:11px; border-radius:50%; background:#000; border:2px solid #52525B; }
+  .tl-dot.g { background:var(--gain); border-color:var(--gain); }
+  .tl-dot.r { background:var(--loss); border-color:var(--loss); }
+  .tl-dot.a { border-color:#fff; }
+  .tl-card { cursor:pointer; }
+  .tl-card:active { background:var(--card2); }
+  .tl-top { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; }
+  .tl-name { font-size:15px; font-weight:600; color:#fff; }
+  .tl-meta { font-size:12px; color:var(--tx3); margin-top:3px; }
+  .tl-res { font-size:13px; font-weight:500; margin-top:8px; line-height:1.4; }
+
+  .kv-wrap { border-top:1px solid var(--line); margin:12px 0; }
+  .kv { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px solid var(--line); font-size:13.5px; }
+  .kv span { color:var(--tx3); }
+  .kv b { text-align:right; font-weight:600; color:var(--tx); }
+  .dlg.blown { max-width:360px; border-color:var(--loss-bd); border-top:3px solid var(--loss); }
+  .dlg.blown .bl-kicker { font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--tx3); }
+  .dlg.blown .bl-h { font-size:20px; letter-spacing:.06em; color:var(--loss); margin:4px 0 6px; }
+  .dlg.blown .bl-sub { color:var(--tx); margin-bottom:4px; font-size:14px; }
+  .dlg.blown .bl-note { font-size:12.5px; color:var(--tx3); margin:0 0 16px; }
+
   /* ============ LAYOUT PRINCIPALE ============ */
   #main { max-width:28rem; margin:0 auto; padding:calc(74px + env(safe-area-inset-top)) 12px calc(84px + env(safe-area-inset-bottom)); }
   .eq-box { height:220px; position:relative; }
@@ -372,6 +432,46 @@ function computeTrade(v) {
   return { gross: g, net: net, r: r, rr: rr };
 }
 
+/* ============ CHALLENGE: COSTANTI & HELPER ============ */
+const PHASES = { p1: 'Fase 1', p2: 'Fase 2', funded: 'Funded / Live', custom: '1-Step / Custom' };
+const PHASE_OPT = { p1: 'Fase 1 (10%)', p2: 'Fase 2 (5%)', funded: 'Funded / Live (0%)', custom: '1-Step / Custom' };
+const PHASE_SHORT = { p1: 'FASE 1', p2: 'FASE 2', funded: 'FUNDED', custom: 'CUSTOM' };
+const PHASE_TARGET = { p1: 10, p2: 5, funded: 0, custom: 10 };
+const dmy = s => s ? String(s).split('-').reverse().join('/') : '—';
+const isArch = a => !!(a && a.challenge && a.challenge.status !== 'active');
+const isDate = s => /^\d{4}-\d{2}-\d{2}$/.test(String(s));
+const clampN = (v, min, max, def) => isNum(v) ? Math.min(max, Math.max(min, Number(v))) : def;
+const ascSort = (a, b) => a.date.localeCompare(b.date) || (a.created - b.created);
+const pctFmt = v => num(v, Number.isInteger(v) ? 0 : 1);
+
+function sanChallenge(c) {
+  if (!c || typeof c !== 'object') return null;
+  const status = ['active', 'passed', 'blown'].indexOf(c.status) >= 0 ? c.status : 'active';
+  const f = c.fail && typeof c.fail === 'object' ? c.fail : null;
+  const out = {
+    phase: PHASES[c.phase] ? c.phase : 'custom',
+    targetPct: clampN(c.targetPct, 0, 100, 0), dailyPct: clampN(c.dailyPct, 0, 100, 5), overallPct: clampN(c.overallPct, 0, 100, 10),
+    trailing: !!c.trailing, minDays: Math.round(clampN(c.minDays, 0, 365, 0)), consistencyPct: clampN(c.consistencyPct, 0, 100, 0),
+    startDate: isDate(c.startDate) ? String(c.startDate) : today(),
+    status: status, endDate: isDate(c.endDate) ? String(c.endDate) : null, fail: null,
+    parentId: c.parentId ? String(c.parentId) : null, chainId: c.chainId ? String(c.chainId) : null,
+    created: isNum(c.created) ? Number(c.created) : Date.now()
+  };
+  if (status === 'blown') {
+    out.fail = {
+      rule: f && f.rule === 'daily' ? 'daily' : 'overall',
+      date: f && isDate(f.date) ? String(f.date) : (out.endDate || out.startDate),
+      tradeId: f && f.tradeId ? String(f.tradeId) : null,
+      amount: f && isNum(f.amount) ? Number(f.amount) : 0, pct: f && isNum(f.pct) ? Number(f.pct) : 0,
+      limit: f && isNum(f.limit) ? Number(f.limit) : 0, balance: f && isNum(f.balance) ? Number(f.balance) : 0,
+      asset: f && f.asset ? String(f.asset).slice(0, 20) : '', dir: f && f.dir === 'short' ? 'short' : 'long',
+      pnl: f && isNum(f.pnl) ? Number(f.pnl) : 0
+    };
+    if (!out.endDate) out.endDate = out.fail.date;
+  }
+  return out;
+}
+
 /* ============ STATO & PERSISTENZA ============ */
 function defaultTags() { return { setups: DEF_SETUPS.slice(), psych: DEF_PSY.slice() }; }
 
@@ -410,7 +510,8 @@ function seed() {
 function sanitizeState(d) {
   if (!d || !Array.isArray(d.accounts) || !Array.isArray(d.trades)) throw new Error('Formato non valido');
   const accounts = d.accounts.filter(a => a && a.id != null && a.name != null).map(a => ({
-    id: String(a.id), name: String(a.name).slice(0, 40), currency: a.currency === '€' ? '€' : '$', initial: isNum(a.initial) ? Number(a.initial) : 0
+    id: String(a.id), name: String(a.name).slice(0, 40), currency: a.currency === '€' ? '€' : '$', initial: isNum(a.initial) ? Number(a.initial) : 0,
+    challenge: sanChallenge(a.challenge)
   }));
   if (!accounts.length) throw new Error('Nessun conto');
   const ids = new Set(accounts.map(a => a.id));
@@ -430,7 +531,8 @@ function sanitizeState(d) {
     t.setups.forEach(x => { if (!tags.setups.includes(x)) tags.setups.push(x); });
     t.psych.forEach(x => { if (!tags.psych.includes(x)) tags.psych.push(x); });
   });
-  const active = (d.active === 'all' || ids.has(String(d.active))) ? String(d.active) : accounts[0].id;
+  const live = accounts.filter(a => !isArch(a));
+  const active = (d.active === 'all' && live.length) ? 'all' : (live.some(a => a.id === String(d.active)) ? String(d.active) : (live.length ? live[0].id : ''));
   return { accounts, trades, tags, active };
 }
 
@@ -453,16 +555,159 @@ const now = new Date();
 const ui = {
   tab: 'dashboard', calYear: now.getFullYear(), calMonth: now.getMonth(), calSel: null,
   fResult: 'all', fAsset: 'all', editingId: null, formDir: 'long',
-  formSetups: new Set(), formPsych: new Set(), accEdit: null
+  formSetups: new Set(), formPsych: new Set(), accEdit: null,
+  dashTab: 'overview', journeyDetail: null
 };
 let chart = null;
 
 /* ============ SELETTORI ============ */
 const accById = id => S.accounts.find(a => a.id === id);
-const scopeAccounts = () => S.active === 'all' ? S.accounts : S.accounts.filter(a => a.id === S.active);
+const liveAccounts = () => S.accounts.filter(a => !isArch(a));
+const scopeAccounts = () => S.active === 'all' ? liveAccounts() : liveAccounts().filter(a => a.id === S.active);
+function fixActive() {
+  const live = liveAccounts();
+  if (S.active === 'all' && live.length) return;
+  if (!live.some(a => a.id === S.active)) S.active = live.length ? live[0].id : '';
+}
 function scopeTrades() { const ids = new Set(scopeAccounts().map(a => a.id)); return S.trades.filter(t => ids.has(t.accountId)); }
 function scopeCur() { const c = [...new Set(scopeAccounts().map(a => a.currency))]; return c.length === 1 ? c[0] : ''; }
 const byDateDesc = (a, b) => b.date.localeCompare(a.date) || (b.created - a.created);
+
+/* ============ CHALLENGE: MOTORE REGOLE ============ */
+function evalChallenge(a) {
+  const c = a.challenge;
+  const all = S.trades.filter(t => t.accountId === a.id).sort(ascSort);
+  const pre = all.filter(t => t.date < c.startDate), post = all.filter(t => t.date >= c.startDate);
+  const base = r2(a.initial + sum(pre, t => t.pnl));
+  const rulesOn = base > 0;
+  const targetAmt = r2(base * c.targetPct / 100), dailyAmt = r2(base * c.dailyPct / 100), overallAmt = r2(base * c.overallPct / 100);
+  let bal = base, hwm = base, violation = null, lastDate = null, riskCount = 0;
+  const dayMap = {};
+  post.forEach(t => {
+    bal = r2(bal + t.pnl);
+    if (bal > hwm) hwm = bal;
+    dayMap[t.date] = r2((dayMap[t.date] || 0) + t.pnl);
+    lastDate = t.date;
+    if (t.pnl < -0.02 * base) riskCount++;
+    if (violation || !rulesOn) return;
+    const ref = c.trailing ? hwm : base;
+    const lim = r2(ref - overallAmt);
+    if (c.overallPct > 0 && bal <= lim) {
+      violation = { rule: 'overall', date: t.date, trade: t, amount: r2(ref - bal), pct: r2(-(ref - bal) / base * 100), limit: lim, balance: bal };
+    } else if (c.dailyPct > 0 && dayMap[t.date] <= -dailyAmt) {
+      const loss = -dayMap[t.date];
+      violation = { rule: 'daily', date: t.date, trade: t, amount: r2(loss), pct: r2(-loss / base * 100), limit: dailyAmt, balance: bal };
+    }
+  });
+  const dayKeys = Object.keys(dayMap);
+  let bestDay = 0;
+  dayKeys.forEach(k => { if (dayMap[k] > bestDay) bestDay = dayMap[k]; });
+  const profit = r2(bal - base);
+  const tradingDays = dayKeys.length;
+  const todayLoss = Math.max(0, -(dayMap[today()] || 0));
+  const floor = r2((c.trailing ? hwm : base) - overallAmt);
+  const consOn = c.consistencyPct > 0;
+  const bestPct = profit > 0 ? bestDay / profit * 100 : null;
+  const consOk = !consOn || (bestPct != null && bestPct <= c.consistencyPct + 1e-9);
+  const reached = targetAmt > 0 && profit >= targetAmt;
+  const daysOk = c.minDays <= 0 || tradingDays >= c.minDays;
+  return {
+    base, targetAmt, dailyAmt, overallAmt, balance: bal, hwm, floor, profit, tradingDays, todayLoss, bestDay, bestPct,
+    consOn, consOk, reached, daysOk, riskCount, lastDate, violation,
+    goalsMet: reached && daysOk && consOk && !violation && c.status === 'active'
+  };
+}
+
+function failText(c) {
+  const f = c.fail;
+  return 'Violato ' + (f.rule === 'daily' ? 'Max Daily Loss' : 'Max Overall Loss') + ' (' + num(f.pct, 1) + '%) il ' + dmy(f.date);
+}
+function kvRow(k, v, cls) { return '<div class="kv"><span>' + k + '</span><b class="' + (cls || '') + '">' + v + '</b></div>'; }
+function failRows(a) {
+  const f = a.challenge.fail, cur = a.currency, daily = f.rule === 'daily';
+  return kvRow('Data', dmy(f.date)) +
+    kvRow('Trade che ha causato il blow', esc(f.asset) + ' ' + f.dir.toUpperCase() + ' · <span style="white-space:nowrap">' + money(f.pnl, cur, true) + '</span>', pnlCls(f.pnl)) +
+    kvRow(daily ? 'Perdita giornaliera' : 'Drawdown', money(-f.amount, cur) + ' (' + num(f.pct, 1) + '%)', 't-loss') +
+    kvRow(daily ? 'Limite giornaliero' : 'Soglia di violazione', daily ? money(-f.limit, cur) : money(f.limit, cur)) +
+    kvRow('Bilancio al momento del blow', money(f.balance, cur));
+}
+
+function checkChallenge(id) {
+  const a = accById(id);
+  if (!a || !a.challenge || a.challenge.status !== 'active') return null;
+  const v = evalChallenge(a).violation;
+  if (!v) return null;
+  a.challenge.status = 'blown';
+  a.challenge.endDate = v.date;
+  a.challenge.fail = { rule: v.rule, date: v.date, tradeId: v.trade.id, amount: v.amount, pct: v.pct, limit: v.limit, balance: v.balance, asset: v.trade.asset, dir: v.trade.dir, pnl: v.trade.pnl };
+  return a;
+}
+
+function blownModal(a) {
+  const f = a.challenge.fail;
+  return new Promise(res => {
+    const el = $('confirm');
+    el.innerHTML = '<div class="dlg-wrap"><div class="dlg blown sheet">' +
+      '<div class="bl-kicker">' + esc(a.name) + '</div>' +
+      '<h3 class="bl-h">CHALLENGE FALLITA</h3>' +
+      '<p class="bl-sub">Regola violata: <b>' + (f.rule === 'daily' ? 'Max Daily Loss' : 'Max Overall Loss') + '</b></p>' +
+      '<div class="kv-wrap">' + failRows(a) + '</div>' +
+      '<p class="bl-note">L\'account è stato chiuso: non puoi più inserire trade. Lo trovi nell\'archivio del Journey, consultabile in sola lettura.</p>' +
+      '<div class="grid grid-cols-2 gap-3"><button data-c="close" class="btn btn-ghost">Chiudi</button><button data-c="journey" class="btn btn-light">Apri Journey</button></div>' +
+    '</div></div>';
+    el.classList.remove('hidden');
+    const done = v => { el.classList.add('hidden'); el.innerHTML = ''; res(v); };
+    el.querySelector('[data-c=close]').onclick = () => done('close');
+    el.querySelector('[data-c=journey]').onclick = () => done('journey');
+  });
+}
+
+async function runChecks(ids) {
+  const blown = [];
+  ids.filter((x, i) => ids.indexOf(x) === i).forEach(id => { const b = checkChallenge(id); if (b) blown.push(b); });
+  if (!blown.length) return false;
+  save();
+  closeModal();
+  fixActive();
+  ui.dashTab = 'overview'; ui.journeyDetail = null;
+  renderHeader(); refreshFormAccounts();
+  showTab('dashboard');
+  let goTo = null;
+  for (const b of blown) { if ((await blownModal(b)) === 'journey') goTo = b.id; }
+  if (goTo) { ui.dashTab = 'journey'; ui.journeyDetail = goTo; showTab('dashboard'); }
+  return true;
+}
+
+function nextPhase(p) { return p === 'p1' ? 'p2' : (p === 'p2' || p === 'custom') ? 'funded' : null; }
+function baseName(n) { return String(n).replace(/\s*·\s*(Fase [12]|Funded)\s*$/i, ''); }
+
+async function passChallenge(id) {
+  const a = accById(id);
+  if (!a || !a.challenge || a.challenge.status !== 'active') return;
+  const ev = evalChallenge(a), c = a.challenge, np = nextPhase(c.phase);
+  if (!ev.goalsMet || !np) return toast('Obiettivo non ancora raggiunto', 'err');
+  const suffix = np === 'p2' ? ' · Fase 2' : ' · Funded';
+  const name = baseName(a.name).slice(0, 40 - suffix.length) + suffix;
+  const ok = await confirmBox({ title: 'Segnare come SUPERATA?', msg: '«' + a.name + '» verrà archiviata nel Journey e verrà creato «' + name + '» con capitale ' + money(a.initial, a.currency) + '.', ok: 'Conferma' });
+  if (!ok) return;
+  c.status = 'passed';
+  c.endDate = ev.lastDate || today();
+  const na = {
+    id: uid(), name: name, currency: a.currency, initial: a.initial,
+    challenge: {
+      phase: np, targetPct: np === 'p2' ? 5 : 0, dailyPct: c.dailyPct, overallPct: c.overallPct, trailing: c.trailing,
+      minDays: np === 'funded' ? 0 : c.minDays, consistencyPct: c.consistencyPct, startDate: today(), status: 'active',
+      endDate: null, fail: null, parentId: a.id, chainId: c.chainId || a.id, created: Date.now()
+    }
+  };
+  S.accounts.push(na);
+  if (S.active !== 'all') S.active = na.id;
+  fixActive();
+  save();
+  ui.dashTab = 'overview'; ui.journeyDetail = null;
+  renderHeader(); refreshFormAccounts(); showTab('dashboard');
+  await confirmBox({ title: np === 'p2' ? 'Fase 1 superata' : 'Fase superata', msg: 'Creato «' + name + '» con capitale ' + money(a.initial, a.currency) + '. La challenge precedente è nell\'archivio del Journey.', ok: 'Continua', noCancel: true });
+}
 
 /* ============ TOAST & CONFIRM ============ */
 let toastT = null;
@@ -482,8 +727,8 @@ function confirmBox(o) {
         '<div class="dlg sheet">' +
           '<h3>' + esc(o.title) + '</h3>' +
           '<p>' + esc(o.msg) + '</p>' +
-          '<div class="grid grid-cols-2 gap-3">' +
-            '<button data-c="no" class="btn btn-ghost">Annulla</button>' +
+          '<div class="grid ' + (o.noCancel ? '' : 'grid-cols-2 ') + 'gap-3">' +
+            (o.noCancel ? '' : '<button data-c="no" class="btn btn-ghost">Annulla</button>') +
             '<button data-c="ok" class="btn ' + (o.danger ? 'btn-danger' : 'btn-primary') + '">' + esc(o.ok || 'Conferma') + '</button>' +
           '</div>' +
         '</div>' +
@@ -491,7 +736,8 @@ function confirmBox(o) {
     el.classList.remove('hidden');
     const done = v => { el.classList.add('hidden'); el.innerHTML = ''; res(v); };
     el.querySelector('[data-c=ok]').onclick = () => done(true);
-    el.querySelector('[data-c=no]').onclick = () => done(false);
+    const no = el.querySelector('[data-c=no]');
+    if (no) no.onclick = () => done(false);
     el.firstElementChild.onclick = e => { if (e.target === e.currentTarget) done(false); };
   });
 }
@@ -513,14 +759,38 @@ function renderView(tab) {
 function renderAll() { renderHeader(); refreshFormAccounts(); renderView(ui.tab); }
 
 function renderHeader() {
-  const sel = $('accSelect');
+  const sel = $('accSelect'), live = liveAccounts();
+  if (!live.length) { sel.innerHTML = '<option value="">Nessun conto attivo</option>'; sel.value = ''; return; }
   sel.innerHTML = '<option value="all">Tutti i Conti</option>' +
-    S.accounts.map(a => '<option value="' + esc(a.id) + '">' + esc(a.name) + ' (' + a.currency + ')</option>').join('');
+    live.map(a => '<option value="' + esc(a.id) + '">' + esc(a.name) + ' (' + a.currency + ')</option>').join('');
   sel.value = S.active;
 }
 
 /* ============ DASHBOARD ============ */
+function dashSeg() {
+  const n = S.accounts.filter(a => a.challenge).length;
+  return '<div class="seg2 mb-3">' +
+    '<button class="' + (ui.dashTab === 'overview' ? 'on' : '') + '" data-act="dashTab" data-v="overview">Panoramica</button>' +
+    '<button class="' + (ui.dashTab === 'journey' ? 'on' : '') + '" data-act="dashTab" data-v="journey">Journey' + (n ? '<span class="cnt">' + n + '</span>' : '') + '</button></div>';
+}
+
 function renderDashboard() {
+  if (chart) { chart.destroy(); chart = null; }
+  const root = $('view-dashboard');
+  if (ui.dashTab === 'journey') {
+    let d = ui.journeyDetail ? accById(ui.journeyDetail) : null;
+    if (!d || !d.challenge) { d = null; ui.journeyDetail = null; }
+    root.innerHTML = dashSeg() + (d ? journeyDetailHtml(d) : journeyListHtml());
+    return;
+  }
+  const live = liveAccounts();
+  if (!live.length) {
+    root.innerHTML = dashSeg() + '<div class="card empty" style="padding:24px 16px"><p class="font-semibold t-white mb-2" style="font-size:16px">Nessun conto attivo</p>' +
+      '<p class="mb-3">Le tue challenge sono archiviate nel Journey. Crea un nuovo conto per continuare a operare.</p>' +
+      '<div class="space-y-2"><button class="btn btn-primary" data-act="openSettings">Crea un nuovo conto</button>' +
+      '<button class="btn btn-ghost" data-act="dashTab" data-v="journey">Apri il Journey</button></div></div>';
+    return;
+  }
   const accs = scopeAccounts(), trades = scopeTrades(), cur = scopeCur();
   const init = sum(accs, a => a.initial);
   const net = r2(sum(trades, t => t.pnl));
@@ -531,21 +801,22 @@ function renderDashboard() {
   const gw = sum(wins, t => t.pnl), gl = Math.abs(sum(losses, t => t.pnl));
   const pf = gl > 0 ? gw / gl : (gw > 0 ? Infinity : null);
   const ret = init > 0 ? net / init * 100 : null;
-  const title = S.active === 'all' ? 'Tutti i conti (' + S.accounts.length + ')' : (accs[0] ? accs[0].name : '');
-  const mixed = S.active === 'all' && cur === '' && S.accounts.length > 1;
+  const title = S.active === 'all' ? 'Tutti i conti (' + live.length + ')' : (accs[0] ? accs[0].name : '');
+  const mixed = S.active === 'all' && cur === '' && live.length > 1;
+  const single = (S.active !== 'all' && accs[0] && accs[0].challenge) ? accs[0] : null;
 
   let pfTxt = '—', pfCls = 't-mute';
   if (pf === Infinity) { pfTxt = '∞'; pfCls = 't-gain'; }
   else if (pf != null) { pfTxt = num(pf, 2); pfCls = pf >= 1 ? 't-gain' : 't-loss'; }
 
   let accList = '';
-  if (S.active === 'all' && S.accounts.length > 1) {
+  if (S.active === 'all' && live.length > 1) {
     accList = '<div class="card mt-2.5"><div class="lbl">Dettaglio conti</div><div>' +
-      S.accounts.map(a => {
+      live.map(a => {
         const tt = S.trades.filter(t => t.accountId === a.id);
         const nn = r2(sum(tt, t => t.pnl));
         return '<button data-act="pickAcc" data-id="' + esc(a.id) + '" class="acc-row">' +
-          '<span class="truncate font-semibold" style="padding-right:8px">' + esc(a.name) + '</span>' +
+          '<span class="truncate font-semibold" style="padding-right:8px">' + esc(a.name) + (a.challenge ? ' <span class="pill flat" style="font-size:10px">' + PHASE_SHORT[a.challenge.phase] + '</span>' : '') + '</span>' +
           '<span class="text-right shrink-0"><span class="t-white font-semibold">' + money(a.initial + nn, a.currency) + '</span> ' +
           '<span class="text-xs ' + pnlCls(nn) + '">' + money(nn, '', true) + '</span></span></button>';
       }).join('') + '</div></div>';
@@ -553,7 +824,7 @@ function renderDashboard() {
 
   const pillCls = ret == null ? '' : (ret > 0 ? 'gain' : ret < 0 ? 'loss' : 'flat');
 
-  $('view-dashboard').innerHTML =
+  root.innerHTML = dashSeg() +
     '<div class="card" style="padding:16px">' +
       '<div class="lbl" style="margin-bottom:6px">Bilancio attuale · ' + esc(title) + '</div>' +
       '<div class="bal">' + money(bal, cur) + '</div>' +
@@ -561,6 +832,7 @@ function renderDashboard() {
         (ret != null ? '<span class="pill ' + pillCls + '">' + (ret > 0 ? '+' : '') + num(ret, 2) + '%</span>' : '') + '</div>' +
       (mixed ? '<div class="text-xs mt-2" style="color:#D4A72C">Conti con valute diverse: gli importi sono sommati senza conversione.</div>' : '') +
     '</div>' +
+    (single ? challengeBlock(single) : '') +
 
     '<div class="grid grid-cols-2 gap-2.5 mt-2.5">' +
       '<div class="card"><div class="lbl">Net P&amp;L</div><div class="stat ' + pnlCls(net) + '">' + money(net, cur, true) + '</div></div>' +
@@ -575,6 +847,128 @@ function renderDashboard() {
     accList;
 
   drawEquity(trades, init, cur);
+}
+
+/* ---------- widget Account MetriX ---------- */
+function barHtml(p, cls) { return '<div class="bar"><i class="' + cls + '" style="width:' + Math.max(0, Math.min(100, p)).toFixed(1) + '%"></i></div>'; }
+const useCls = u => u >= 85 ? 'hi' : u >= 60 ? 'mid' : 'ok';
+function mxRow(label, val, bar, sub) {
+  return '<div class="mx-row"><div class="mx-top"><span class="mx-l">' + label + '</span><span class="mx-v">' + val + '</span></div>' + bar + (sub ? '<div class="mx-sub">' + sub + '</div>' : '') + '</div>';
+}
+
+function challengeBlock(a) {
+  const c = a.challenge, ev = evalChallenge(a), cur = a.currency;
+  let h = '';
+  if (ev.goalsMet) {
+    const np = nextPhase(c.phase);
+    h += '<div class="card goal mt-2.5"><div class="goal-t">OBIETTIVO RAGGIUNTO!</div>' +
+      '<p class="goal-s">Profit target e giorni minimi completati' + (ev.consOn ? ', consistency rispettata' : '') + '. ' + (np === 'p2' ? 'Puoi passare alla Fase 2.' : 'Puoi passare al conto Funded.') + '</p>' +
+      '<button class="btn btn-primary mt-3" data-act="passChallenge" data-id="' + esc(a.id) + '">Segna come SUPERATA</button></div>';
+  }
+  h += '<div class="card mt-2.5"><div class="flex items-center justify-between mb-3"><div class="lbl" style="margin:0">Account MetriX</div><span class="pill flat">' + PHASE_SHORT[c.phase] + '</span></div>';
+
+  if (c.targetPct > 0) {
+    const pd = ev.profit / ev.targetAmt * 100;
+    let sub = '';
+    if (ev.reached && !ev.goalsMet) {
+      const miss = [];
+      if (!ev.daysOk) miss.push('mancano ' + (c.minDays - ev.tradingDays) + (c.minDays - ev.tradingDays === 1 ? ' giorno' : ' giorni') + ' di trading');
+      if (!ev.consOk) miss.push('consistency non rispettata');
+      sub = '<span class="t-gain">Target raggiunto</span> · ' + miss.join(' · ');
+    }
+    h += mxRow('Profit Target', money(ev.profit, cur, true) + ' / ' + money(ev.targetAmt, cur) + ' · ' + num(Math.max(0, pd), 1) + '%', barHtml(pd, 'ok'), sub);
+  } else {
+    h += mxRow('Profitto', money(ev.profit, cur, true), '', 'Nessun profit target su questa fase');
+  }
+  if (c.dailyPct > 0) {
+    const used = ev.dailyAmt > 0 ? ev.todayLoss / ev.dailyAmt * 100 : 0;
+    h += mxRow('Daily Loss · oggi', 'Rimasta ' + money(Math.max(0, ev.dailyAmt - ev.todayLoss), cur) + ' / ' + money(ev.dailyAmt, cur), barHtml(used, useCls(used)), 'Violazione se il P&amp;L di oggi tocca ' + money(-ev.dailyAmt, cur));
+  }
+  if (c.overallPct > 0) {
+    const rem = Math.max(0, ev.balance - ev.floor);
+    const usedO = ev.overallAmt > 0 ? (1 - (ev.balance - ev.floor) / ev.overallAmt) * 100 : 0;
+    h += mxRow('Max Loss' + (c.trailing ? ' · trailing' : ''), 'Rimasta ' + money(rem, cur), barHtml(usedO, useCls(usedO)), 'Limite: ' + money(ev.floor, cur));
+  }
+
+  const daysTxt = c.minDays > 0 ? ev.tradingDays + ' / ' + c.minDays + (ev.daysOk ? ' <span class="chk">✓</span>' : '') : String(ev.tradingDays);
+  let tile2;
+  if (ev.consOn) {
+    const cls = ev.bestPct == null ? '' : (ev.consOk ? 't-gain' : 't-loss');
+    tile2 = '<div class="mini"><div class="lbl">Consistency Score</div><div class="mini-v ' + cls + '">' + (ev.bestPct == null ? '—' : num(ev.bestPct, 1) + '% / ' + pctFmt(c.consistencyPct) + '%') + '</div>' +
+      '<div class="mini-s">Miglior giorno ' + money(ev.bestDay, cur) + '</div></div>';
+  } else {
+    tile2 = '<div class="mini"><div class="lbl">Miglior giorno</div><div class="mini-v">' + (ev.bestDay > 0 ? money(ev.bestDay, cur, true) : '—') + '</div></div>';
+  }
+  h += '<div class="grid grid-cols-2 gap-2.5 mt-3"><div class="mini"><div class="lbl">Giorni tradati</div><div class="mini-v">' + daysTxt + '</div></div>' + tile2 + '</div>';
+  if (ev.riskCount > 0) {
+    h += '<div class="mt-3 flex items-center gap-2"><span class="pill warn">⚠ Rischio elevato &gt;2%</span><span class="text-xs t-dim">' + ev.riskCount + ' trade oltre il 2% di perdita</span></div>';
+  }
+  h += '<div class="text-xs t-dim mt-3">Dal ' + dmy(c.startDate) + ' · capitale di riferimento ' + money(ev.base, cur) + '</div></div>';
+  return h;
+}
+
+/* ---------- Journey ---------- */
+function journeyItemHtml(a) {
+  const c = a.challenge, ev = evalChallenge(a), cur = a.currency, st = c.status;
+  const dot = st === 'passed' ? 'g' : st === 'blown' ? 'r' : 'a';
+  const badge = st === 'passed' ? '<span class="pill gain">SUPERATA</span>' : st === 'blown' ? '<span class="pill loss">FALLITA</span>' : '<span class="pill flat">ATTIVA</span>';
+  let res;
+  if (st === 'blown') res = '<div class="tl-res t-loss">' + esc(failText(c)) + '</div>';
+  else if (st === 'passed') res = '<div class="tl-res t-gain">Obiettivo raggiunto: ' + money(ev.profit, cur, true) + (ev.base > 0 ? ' (' + (ev.profit > 0 ? '+' : '') + num(ev.profit / ev.base * 100, 1) + '%)' : '') + ' in ' + ev.tradingDays + ' giorni di trading</div>';
+  else res = '<div class="tl-res t-sub">Profitto ' + money(ev.profit, cur, true) + (c.targetPct > 0 ? ' su target ' + money(ev.targetAmt, cur) : '') + ' · ' + ev.tradingDays + ' giorni tradati</div>';
+  return '<div class="tl-item"><span class="tl-dot ' + dot + '"></span>' +
+    '<div class="card tl-card" role="button" tabindex="0" data-act="jOpen" data-id="' + esc(a.id) + '">' +
+      '<div class="tl-top"><div class="min-w-0"><div class="tl-name truncate">' + esc(a.name) + '</div>' +
+      '<div class="tl-meta">' + PHASES[c.phase] + ' · ' + money(a.initial, cur) + '</div></div>' + badge + '</div>' +
+      '<div class="tl-meta" style="margin-top:6px">' + dmy(c.startDate) + ' → ' + (c.endDate ? dmy(c.endDate) : 'in corso') + '</div>' +
+      res +
+    '</div></div>';
+}
+
+function journeyListHtml() {
+  const list = S.accounts.filter(a => a.challenge).sort((x, y) => y.challenge.startDate.localeCompare(x.challenge.startDate) || (y.challenge.created - x.challenge.created));
+  if (!list.length) {
+    return '<div class="card empty" style="padding:24px 16px"><p class="font-semibold t-white mb-2" style="font-size:16px">Nessuna challenge</p>' +
+      '<p class="mb-3">Attiva le regole Prop Firm su un conto nuovo o esistente dal menu Portafoglio: qui vedrai la timeline di tutte le tue valutazioni.</p>' +
+      '<button class="btn btn-ghost" data-act="openSettings">Apri Portafoglio</button></div>';
+  }
+  const np = list.filter(a => a.challenge.status === 'passed').length;
+  const nb = list.filter(a => a.challenge.status === 'blown').length;
+  const na = list.length - np - nb;
+  const stat = (l, v, cls) => '<div class="card" style="padding:12px"><div class="lbl">' + l + '</div><div class="stat ' + (v ? cls : '') + '">' + v + '</div></div>';
+  return '<div class="grid grid-cols-3 gap-2.5">' + stat('Attive', na, '') + stat('Superate', np, 't-gain') + stat('Fallite', nb, 't-loss') + '</div>' +
+    '<div class="sec" style="margin-top:18px">Timeline</div><div class="tl">' + list.map(a => journeyItemHtml(a)).join('') + '</div>';
+}
+
+function journeyDetailHtml(a) {
+  const c = a.challenge, ev = evalChallenge(a), cur = a.currency, st = c.status;
+  const trades = S.trades.filter(t => t.accountId === a.id).sort(byDateDesc);
+  const wins = trades.filter(t => t.pnl > 0).length;
+  const badge = st === 'passed' ? '<span class="pill gain">SUPERATA</span>' : st === 'blown' ? '<span class="pill loss">FALLITA</span>' : '<span class="pill flat">ATTIVA</span>';
+  let h = '<button class="back" data-act="jBack">‹ Journey</button>' +
+    '<div class="card" style="padding:16px"><div class="flex items-start justify-between gap-2"><div class="min-w-0"><div class="page-title truncate">' + esc(a.name) + '</div>' +
+    '<div class="text-sm t-dim mt-1">' + PHASES[c.phase] + ' · ' + money(a.initial, cur) + '</div></div>' + badge + '</div>' +
+    '<div class="text-sm t-sub mt-3">' + dmy(c.startDate) + ' → ' + (c.endDate ? dmy(c.endDate) : 'in corso') + '</div></div>';
+  if (st === 'blown' && c.fail) {
+    h += '<div class="card mt-2.5" style="border-color:var(--loss-bd)"><div class="lbl" style="color:var(--loss)">Motivo del fallimento</div>' +
+      '<div class="font-semibold t-white" style="font-size:15px">' + esc(failText(c)) + '</div><div class="kv-wrap" style="margin-bottom:0">' + failRows(a) + '</div></div>';
+  } else if (st === 'passed') {
+    const nxt = S.accounts.find(x => x.challenge && x.challenge.parentId === a.id);
+    h += '<div class="card mt-2.5" style="border-color:var(--gain-bd)"><div class="lbl" style="color:var(--gain)">Obiettivo raggiunto</div>' +
+      '<div class="kv-wrap" style="margin-top:4px;margin-bottom:0">' +
+      kvRow('Profitto', money(ev.profit, cur, true) + (ev.base > 0 ? ' (' + num(ev.profit / ev.base * 100, 1) + '%)' : ''), pnlCls(ev.profit)) +
+      kvRow('Giorni di trading', String(ev.tradingDays)) +
+      (nxt ? kvRow('Fase successiva', esc(nxt.name)) : '') + '</div></div>';
+  }
+  h += '<div class="grid grid-cols-2 gap-2.5 mt-2.5">' +
+    '<div class="card"><div class="lbl">Net P&amp;L</div><div class="stat ' + pnlCls(ev.profit) + '">' + money(ev.profit, cur, true) + '</div></div>' +
+    '<div class="card"><div class="lbl">Win Rate</div><div class="stat">' + (trades.length ? num(wins / trades.length * 100, 1) + '%' : '—') + '</div></div>' +
+    '<div class="card"><div class="lbl">Totale Trade</div><div class="stat">' + trades.length + '</div></div>' +
+    '<div class="card"><div class="lbl">Giorni tradati</div><div class="stat">' + ev.tradingDays + '</div></div></div>';
+  h += '<div class="sec">Trade · sola lettura (' + trades.length + ')</div>' +
+    (trades.length ? '<div class="space-y-3">' + trades.map(t => tradeCardHtml(t, true)).join('') + '</div>' : '<div class="card empty">Nessun trade registrato.</div>');
+  h += '<button class="btn btn-danger mt-5" data-act="jDelete" data-id="' + esc(a.id) + '">Elimina definitivamente</button>';
+  return h;
 }
 
 function drawEquity(trades, init, cur) {
@@ -618,7 +1012,8 @@ function drawEquity(trades, init, cur) {
 }
 
 /* ============ SCHEDA TRADE ============ */
-function tradeCard(t) {
+const tradeCard = t => tradeCardHtml(t, false);
+function tradeCardHtml(t, ro) {
   const a = accById(t.accountId);
   const cur = a ? a.currency : '';
   const cls = pnlCls(t.pnl);
@@ -633,17 +1028,17 @@ function tradeCard(t) {
     '<div class="flex items-start justify-between gap-2">' +
       '<div class="min-w-0"><div class="flex items-center flex-wrap gap-2"><span class="tc-asset">' + esc(t.asset) + '</span>' +
         '<span class="badge ' + t.dir + '">' + t.dir.toUpperCase() + '</span>' +
-        (S.active === 'all' && a ? '<span class="badge acc">' + esc(a.name) + '</span>' : '') + '</div>' +
+        (!ro && S.active === 'all' && a ? '<span class="badge acc">' + esc(a.name) + '</span>' : '') + '</div>' +
         '<div class="text-xs t-dim mt-1">' + longDate(t.date) + '</div></div>' +
       '<div class="text-right shrink-0"><div class="tc-pnl ' + cls + '">' + money(t.pnl, cur, true) + '</div></div>' +
     '</div>' +
     '<div class="text-sm t-sub mt-2">' + prices + '</div>' +
     (rTxt.length ? '<div class="text-sm t-dim mt-1">' + rTxt.join(' · ') + '</div>' : '') +
     (tags ? '<div class="flex flex-wrap gap-1.5 mt-2.5">' + tags + '</div>' : '') +
-    (t.notes ? '<p class="text-sm t-sub mt-2.5 clamp2">' + esc(t.notes) + '</p>' : '') +
+    (t.notes ? '<p class="text-sm t-sub mt-2.5' + (ro ? '" style="white-space:pre-wrap' : ' clamp2') + '">' + esc(t.notes) + '</p>' : '') +
     (shot ? '<div class="mt-2">' + shot + '</div>' : '') +
-    '<div class="flex gap-2 mt-3"><button class="mini-btn" data-act="editTrade" data-id="' + esc(t.id) + '">Modifica</button>' +
-    '<button class="mini-btn del" data-act="delTrade" data-id="' + esc(t.id) + '">Elimina</button></div>' +
+    (ro ? '' : '<div class="flex gap-2 mt-3"><button class="mini-btn" data-act="editTrade" data-id="' + esc(t.id) + '">Modifica</button>' +
+    '<button class="mini-btn del" data-act="delTrade" data-id="' + esc(t.id) + '">Elimina</button></div>') +
   '</div>';
 }
 
@@ -737,12 +1132,17 @@ function renderHistory() {
 }
 
 /* ============ FORM TRADE ============ */
-function defaultFormAccount() { return S.active !== 'all' && accById(S.active) ? S.active : S.accounts[0].id; }
+function defaultFormAccount() {
+  const live = liveAccounts();
+  if (S.active !== 'all' && live.some(a => a.id === S.active)) return S.active;
+  return live.length ? live[0].id : '';
+}
 
 function refreshFormAccounts() {
-  const sel = $('fAccount'), prev = sel.value;
-  sel.innerHTML = S.accounts.map(a => '<option value="' + esc(a.id) + '">' + esc(a.name) + ' (' + a.currency + ')</option>').join('');
-  sel.value = accById(prev) ? prev : defaultFormAccount();
+  const sel = $('fAccount'), prev = sel.value, live = liveAccounts();
+  if (!live.length) { sel.innerHTML = '<option value="">Nessun conto attivo</option>'; sel.value = ''; return; }
+  sel.innerHTML = live.map(a => '<option value="' + esc(a.id) + '">' + esc(a.name) + ' (' + a.currency + ')</option>').join('');
+  sel.value = live.some(a => a.id === prev) ? prev : defaultFormAccount();
 }
 
 function chipHtml(t, kind, on) {
@@ -799,6 +1199,7 @@ function resetForm(date) {
 function startEdit(id) {
   const t = S.trades.find(x => x.id === id);
   if (!t) return;
+  if (isArch(accById(t.accountId))) return toast('Challenge archiviata: sola lettura', 'err');
   showTab('add');
   ui.editingId = id;
   refreshFormAccounts();
@@ -820,12 +1221,13 @@ function startEdit(id) {
   updatePreview();
 }
 
-function saveTrade() {
+async function saveTrade() {
   const date = $('fDate').value;
   const asset = $('fAsset').value.trim().toUpperCase();
   const accountId = $('fAccount').value;
   const v = formValues();
-  if (!accountId || !accById(accountId)) return toast('Seleziona un conto', 'err');
+  const acc = accById(accountId);
+  if (!acc || isArch(acc)) return toast('Nessun conto attivo selezionato', 'err');
   if (!date) return toast('Inserisci la data', 'err');
   if (!asset) return toast("Inserisci l'asset (es. EURUSD)", 'err');
   if (v.gross == null && !(v.entry != null && v.exit != null && v.size != null)) return toast('Inserisci entrata, uscita e size (oppure il P&L lordo)', 'err');
@@ -840,10 +1242,13 @@ function saveTrade() {
     setups: S.tags.setups.filter(x => ui.formSetups.has(x)), psych: S.tags.psych.filter(x => ui.formPsych.has(x)),
     notes: $('fNotes').value.trim(), shot: shot, created: old ? old.created : Date.now()
   };
+  const affected = [accountId];
+  if (old) affected.push(old.accountId);
   if (old) S.trades[S.trades.indexOf(old)] = t; else S.trades.push(t);
   save();
   const inScope = S.active === 'all' || S.active === accountId;
   resetForm();
+  if (await runChecks(affected)) return;
   showTab('history');
   toast(inScope ? (old ? 'Trade aggiornato' : 'Trade salvato') : 'Trade salvato su «' + accById(accountId).name + '»');
 }
@@ -857,30 +1262,64 @@ function openModal() {
 }
 function closeModal() { $('modal').classList.add('hidden'); document.body.style.overflow = ''; }
 
+function chDefaults(a) {
+  if (a && a.challenge) return a.challenge;
+  let start = today();
+  if (a) {
+    const ds = S.trades.filter(t => t.accountId === a.id).map(t => t.date).sort();
+    if (ds.length) start = ds[0];
+  }
+  return { phase: 'p1', targetPct: 10, dailyPct: 5, overallPct: 10, trailing: false, minDays: 4, consistencyPct: 0, startDate: start };
+}
+
 function renderAccountsModal() {
   const editing = ui.accEdit ? accById(ui.accEdit) : null;
-  const rows = S.accounts.map(a => {
+  const live = liveAccounts();
+  const nCh = S.accounts.filter(a => a.challenge).length;
+  const nArch = S.accounts.filter(isArch).length;
+  const cd = chDefaults(editing);
+  const chOn = !!(editing && editing.challenge);
+  const fld = (id, label, v, mode) => '<div><label class="lbl" for="' + id + '">' + label + '</label><input id="' + id + '" type="number" step="any" inputmode="' + (mode || 'decimal') + '" class="inp" value="' + esc(v) + '"></div>';
+  const rows = live.map(a => {
     const tt = S.trades.filter(t => t.accountId === a.id);
     const nn = r2(sum(tt, t => t.pnl));
     return '<div class="card in" style="padding:12px">' +
       '<div class="flex items-start justify-between gap-2"><div class="min-w-0"><div class="font-semibold truncate">' + esc(a.name) + '</div>' +
-      '<div class="text-xs t-dim">' + a.currency + ' · ' + tt.length + ' trade</div></div>' +
+      '<div class="text-xs t-dim">' + a.currency + ' · ' + tt.length + ' trade' + (a.challenge ? ' · <span class="t-sub">Challenge ' + PHASE_SHORT[a.challenge.phase] + '</span>' : '') + '</div></div>' +
       '<div class="text-right shrink-0"><div class="font-semibold t-white">' + money(a.initial + nn, a.currency) + '</div><div class="text-xs ' + pnlCls(nn) + '">' + money(nn, a.currency, true) + '</div></div></div>' +
       '<div class="flex gap-2 mt-2.5"><button class="mini-btn" data-act="accEdit" data-id="' + esc(a.id) + '">Modifica</button>' +
       '<button class="mini-btn del" data-act="accDelete" data-id="' + esc(a.id) + '"' + (S.accounts.length <= 1 ? ' disabled' : '') + '>Elimina</button></div></div>';
   }).join('');
+  const phaseOpts = Object.keys(PHASES).map(k => '<option value="' + k + '"' + (cd.phase === k ? ' selected' : '') + '>' + PHASE_OPT[k] + '</option>').join('');
 
   $('modalBody').innerHTML =
     '<div class="mh"><h2 class="text-lg font-semibold">Conti e Backup</h2>' +
     '<button class="close-btn" data-act="closeModal" aria-label="Chiudi">✕</button></div>' +
-    '<h3 class="sec" style="margin-top:8px">I tuoi conti</h3><div class="space-y-2">' + rows + '</div>' +
+    '<h3 class="sec" style="margin-top:8px">I tuoi conti</h3>' +
+    (rows ? '<div class="space-y-2">' + rows + '</div>' : '<div class="card in empty">Nessun conto attivo: creane uno qui sotto.</div>') +
     (S.accounts.length <= 1 ? '<p class="hint">Non puoi eliminare l\'ultimo conto rimasto.</p>' : '') +
+    '<button class="btn btn-ghost mt-3" data-act="goJourney">Challenge Journey' + (nCh ? ' (' + nCh + ')' : '') + '</button>' +
+    (nArch ? '<p class="hint" style="margin-top:8px">' + nArch + (nArch === 1 ? ' challenge archiviata' : ' challenge archiviate') + ' nel Journey, fuori dai conti attivi.</p>' : '') +
     '<h3 class="sec">' + (editing ? 'Modifica conto' : 'Nuovo conto') + '</h3>' +
     '<div class="space-y-3">' +
       '<div><label class="lbl" for="accName">Nome conto</label><input id="accName" class="inp" maxlength="40" placeholder="es. FTMO 50k, Conto Reale, Demo" value="' + esc(editing ? editing.name : '') + '"></div>' +
       '<div class="grid grid-cols-2 gap-3">' +
         '<div><label class="lbl" for="accCur">Valuta</label><select id="accCur" class="inp"><option value="$"' + (editing && editing.currency === '$' ? ' selected' : '') + '>$ Dollaro</option><option value="€"' + (editing && editing.currency === '€' ? ' selected' : '') + '>€ Euro</option></select></div>' +
         '<div><label class="lbl" for="accInit">Capitale iniziale</label><input id="accInit" type="number" step="any" inputmode="decimal" class="inp" placeholder="10000" value="' + (editing ? esc(editing.initial) : '') + '"></div>' +
+      '</div>' +
+      '<label class="sw-row"><span><span class="font-semibold" style="display:block">Attiva regole Prop Firm Challenge</span><span class="text-xs t-dim">Se spento, resta un conto standard.</span></span>' +
+        '<span class="sw"><input type="checkbox" id="chOn"' + (chOn ? ' checked' : '') + '><i></i></span></label>' +
+      '<div id="chBox" class="chbox space-y-3' + (chOn ? '' : ' hidden') + '">' +
+        '<button type="button" class="btn btn-ghost" data-act="chPreset">Applica Preset FTMO (2-Step)</button>' +
+        '<div><label class="lbl" for="chPhase">Fase</label><select id="chPhase" class="inp">' + phaseOpts + '</select></div>' +
+        '<div class="grid grid-cols-2 gap-3">' +
+          fld('chTarget', 'Profit Target (%)', cd.targetPct) + fld('chDaily', 'Max Daily Loss (%)', cd.dailyPct) +
+          fld('chOverall', 'Max Overall Loss (%)', cd.overallPct) +
+          '<div><label class="lbl" for="chTrail">Tipo drawdown</label><select id="chTrail" class="inp"><option value="static"' + (cd.trailing ? '' : ' selected') + '>Statico</option><option value="trailing"' + (cd.trailing ? ' selected' : '') + '>Trailing</option></select></div>' +
+          fld('chMinDays', 'Giorni minimi di trading', cd.minDays, 'numeric') + fld('chCons', 'Consistency Rule (%)', cd.consistencyPct) +
+        '</div>' +
+        '<div><label class="lbl" for="chStart">Data inizio challenge</label><input id="chStart" type="date" class="inp" value="' + esc(cd.startDate) + '"></div>' +
+        '<p class="hint" style="margin-top:0">Le percentuali si calcolano sul capitale di partenza della challenge (saldo del conto alla data di inizio) e sui trade chiusi. Con il drawdown Trailing la soglia sale insieme al massimo bilancio raggiunto. Consistency: il miglior giorno non deve superare quella % del profitto totale. Con 0 una regola è disattivata. Se violi Daily o Overall Loss il conto viene chiuso automaticamente.</p>' +
       '</div>' +
       '<button class="btn btn-primary" data-act="accSave">' + (editing ? 'Salva modifiche' : 'Aggiungi conto') + '</button>' +
       (editing ? '<button class="btn btn-ghost" data-act="accCancel">Annulla modifica</button>' : '') +
@@ -890,32 +1329,65 @@ function renderAccountsModal() {
       '<button class="btn btn-primary btn-lg" data-act="exportBackup">⬇ Esporta Backup Completo (JSON)</button>' +
       '<button class="btn btn-ghost btn-lg" data-act="importBackup">⬆ Importa Backup</button>' +
     '</div>' +
-    '<p class="hint">Il backup contiene tutti i conti e tutti i trade. Salvalo nei File del telefono: se cancelli i dati del browser, i dati dell\'app vengono persi.</p>' +
+    '<p class="hint">Il backup contiene tutti i conti (challenge incluse) e tutti i trade. Salvalo nei File del telefono: se cancelli i dati del browser, i dati dell\'app vengono persi.</p>' +
     '<h3 class="sec">Zona pericolosa</h3>' +
     '<button class="btn btn-danger" data-act="resetAll">Azzera tutto e inizia da zero</button>' +
     '<div style="height:16px"></div>';
 }
 
-function saveAccount() {
+function applyPreset() {
+  let p = $('chPhase').value;
+  if (p === 'custom') p = 'p1';
+  $('chPhase').value = p;
+  $('chTarget').value = PHASE_TARGET[p];
+  $('chDaily').value = 5; $('chOverall').value = 10; $('chTrail').value = 'static';
+  $('chMinDays').value = p === 'funded' ? 0 : 4; $('chCons').value = 0;
+  toast('Preset FTMO 2-Step applicato');
+}
+
+async function saveAccount() {
   const name = $('accName').value.trim();
   const currency = $('accCur').value === '€' ? '€' : '$';
   const initial = readNum('accInit');
   if (!name) return toast('Inserisci il nome del conto', 'err');
   if (initial == null || initial < 0) return toast('Inserisci un capitale iniziale valido', 'err');
+  const on = $('chOn').checked;
+  let ch = null;
+  if (on) {
+    if (initial <= 0) return toast('Per la challenge serve un capitale iniziale maggiore di zero', 'err');
+    const f = { phase: $('chPhase').value, targetPct: readNum('chTarget'), dailyPct: readNum('chDaily'), overallPct: readNum('chOverall'), minDays: readNum('chMinDays'), consistencyPct: readNum('chCons'), startDate: $('chStart').value };
+    if ([f.targetPct, f.dailyPct, f.overallPct, f.consistencyPct].some(x => x == null || x < 0 || x > 100)) return toast('Le percentuali devono essere comprese tra 0 e 100', 'err');
+    if (f.minDays == null || f.minDays < 0) return toast('Giorni minimi non validi', 'err');
+    if (!isDate(f.startDate)) return toast('Inserisci la data di inizio della challenge', 'err');
+    ch = { phase: PHASES[f.phase] ? f.phase : 'custom', targetPct: f.targetPct, dailyPct: f.dailyPct, overallPct: f.overallPct, trailing: $('chTrail').value === 'trailing', minDays: Math.round(f.minDays), consistencyPct: f.consistencyPct, startDate: f.startDate };
+  }
+  const blank = () => ({ status: 'active', endDate: null, fail: null, parentId: null, chainId: null, created: Date.now() });
+  let id, msg;
   if (ui.accEdit) {
     const a = accById(ui.accEdit);
-    if (a) { a.name = name; a.currency = currency; a.initial = initial; }
-    toast('Conto aggiornato');
+    if (!a) { ui.accEdit = null; return renderAccountsModal(); }
+    if (isArch(a)) return toast('Challenge archiviata: sola lettura', 'err');
+    if (a.challenge && !on) {
+      const ok = await confirmBox({ title: 'Disattivare le regole?', msg: '«' + a.name + '» tornerà un conto standard e uscirà dal Journey. I trade restano.', ok: 'Disattiva', danger: true });
+      if (!ok) return;
+    }
+    a.name = name; a.currency = currency; a.initial = initial;
+    a.challenge = on ? Object.assign(blank(), a.challenge || {}, ch) : null;
+    id = a.id; msg = 'Conto aggiornato';
   } else {
-    S.accounts.push({ id: uid(), name: name, currency: currency, initial: initial });
-    toast('Conto aggiunto');
+    id = uid();
+    S.accounts.push({ id: id, name: name, currency: currency, initial: initial, challenge: on ? Object.assign(blank(), ch) : null });
+    msg = 'Conto aggiunto';
   }
   ui.accEdit = null;
-  save(); renderHeader(); refreshFormAccounts(); renderAccountsModal(); renderView(ui.tab);
+  save(); renderHeader(); refreshFormAccounts();
+  if (on && await runChecks([id])) return;
+  renderAccountsModal(); renderView(ui.tab);
+  toast(msg);
 }
 
 async function deleteAccount(id) {
-  if (S.accounts.length <= 1) return toast("Non puoi eliminare l'ultimo conto", 'err');
+  if (S.accounts.length <= 1) return toast("Non puoi eliminare l'ultimo conto rimasto", 'err');
   const a = accById(id);
   if (!a) return;
   const n = S.trades.filter(t => t.accountId === id).length;
@@ -924,15 +1396,16 @@ async function deleteAccount(id) {
   const editedTrade = ui.editingId ? S.trades.find(t => t.id === ui.editingId) : null;
   S.accounts = S.accounts.filter(x => x.id !== id);
   S.trades = S.trades.filter(t => t.accountId !== id);
-  if (S.active === id) S.active = S.accounts[0].id;
+  fixActive();
   if (ui.accEdit === id) ui.accEdit = null;
+  if (ui.journeyDetail === id) ui.journeyDetail = null;
   if (editedTrade && editedTrade.accountId === id) resetForm();
   save(); renderHeader(); refreshFormAccounts(); renderAccountsModal(); renderView(ui.tab);
   toast('Conto eliminato');
 }
 
 function exportBackup() {
-  const data = { app: 'trading-journal', version: 1, exportedAt: new Date().toISOString(), active: S.active, accounts: S.accounts, trades: S.trades, tags: S.tags };
+  const data = { app: 'trading-journal', version: 2, exportedAt: new Date().toISOString(), active: S.active, accounts: S.accounts, trades: S.trades, tags: S.tags };
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -948,7 +1421,7 @@ async function resetAll() {
   const id = uid();
   S = { accounts: [{ id: id, name: 'Il Mio Conto', currency: '$', initial: 0 }], trades: [], tags: defaultTags(), active: id };
   save();
-  ui.fResult = 'all'; ui.fAsset = 'all'; ui.calSel = null;
+  ui.fResult = 'all'; ui.fAsset = 'all'; ui.calSel = null; ui.dashTab = 'overview'; ui.journeyDetail = null;
   resetForm();
   renderHeader(); renderView(ui.tab);
   ui.accEdit = id;
@@ -958,7 +1431,10 @@ async function resetAll() {
 
 /* ============ EVENTI ============ */
 const handlers = {
-  tab: el => showTab(el.dataset.tab),
+  tab: el => {
+    if (el.dataset.tab === 'dashboard') { ui.dashTab = 'overview'; ui.journeyDetail = null; }
+    showTab(el.dataset.tab);
+  },
   openSettings: () => openModal(),
   closeModal: () => closeModal(),
   pickAcc: el => { S.active = el.dataset.id; save(); renderHeader(); if (!ui.editingId) $('fAccount').value = defaultFormAccount(); renderView(ui.tab); window.scrollTo(0, 0); },
@@ -977,6 +1453,7 @@ const handlers = {
     S.trades = S.trades.filter(x => x.id !== t.id);
     if (ui.editingId === t.id) resetForm();
     save(); renderView(ui.tab); toast('Trade eliminato');
+    await runChecks([t.accountId]);
   },
   dir: el => setDir(el.dataset.v),
   toggleTag: el => {
@@ -1003,9 +1480,22 @@ const handlers = {
   accCancel: () => { ui.accEdit = null; renderAccountsModal(); },
   accSave: () => saveAccount(),
   accDelete: el => deleteAccount(el.dataset.id),
+  chPreset: () => applyPreset(),
   exportBackup: () => exportBackup(),
   importBackup: () => $('importFile').click(),
-  resetAll: () => resetAll()
+  resetAll: () => resetAll(),
+  dashTab: el => { ui.dashTab = el.dataset.v; ui.journeyDetail = null; renderDashboard(); window.scrollTo(0, 0); },
+  goJourney: () => { closeModal(); ui.dashTab = 'journey'; ui.journeyDetail = null; showTab('dashboard'); },
+  jOpen: el => {
+    const a = accById(el.dataset.id);
+    if (!a) return;
+    if (isArch(a)) { ui.journeyDetail = a.id; }
+    else { S.active = a.id; save(); ui.dashTab = 'overview'; ui.journeyDetail = null; renderHeader(); if (!ui.editingId) $('fAccount').value = defaultFormAccount(); }
+    renderDashboard(); window.scrollTo(0, 0);
+  },
+  jBack: () => { ui.journeyDetail = null; renderDashboard(); window.scrollTo(0, 0); },
+  jDelete: el => deleteAccount(el.dataset.id),
+  passChallenge: el => passChallenge(el.dataset.id)
 };
 
 document.addEventListener('click', e => {
@@ -1016,7 +1506,10 @@ document.addEventListener('click', e => {
 });
 
 document.addEventListener('change', e => {
-  if (e.target.id === 'hAsset') { ui.fAsset = e.target.value; renderHistory(); }
+  const id = e.target.id;
+  if (id === 'hAsset') { ui.fAsset = e.target.value; renderHistory(); }
+  else if (id === 'chOn') { $('chBox').classList.toggle('hidden', !e.target.checked); }
+  else if (id === 'chPhase') { const p = e.target.value; if (p !== 'custom') $('chTarget').value = PHASE_TARGET[p]; }
 });
 
 $('accSelect').addEventListener('change', e => {
@@ -1045,7 +1538,7 @@ $('importFile').addEventListener('change', async e => {
     if (!ok) return;
     S = ns;
     save();
-    ui.fResult = 'all'; ui.fAsset = 'all'; ui.calSel = null; ui.accEdit = null;
+    ui.fResult = 'all'; ui.fAsset = 'all'; ui.calSel = null; ui.accEdit = null; ui.dashTab = 'overview'; ui.journeyDetail = null;
     resetForm();
     renderHeader(); renderView(ui.tab);
     if (!$('modal').classList.contains('hidden')) renderAccountsModal();
